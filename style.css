@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+  min-height: 100vh;
+}
+.header {
+  background-color: white;
+}
+.text-center {
+  background-color: white;
+  border-radius: 100px;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+  margin: 20px auto;
+}
+.highlight-design {
+  color: #0070f3; /* blue accent */
+  font-weight: 600;
+  font-style: oblique;
+}
+
+.highlight-education {
+  color: #ff6b6b; /* coral/red accent */
+  font-style: oblique;
+}
+
+#custom-cards h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #212529;
+  text-align: center;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+#custom-cards h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #d63384, #6f42c1);
+  border-radius: 2px;
+}
+
+.card-cover {
+  background-size: cover; /* ensures full coverage of the box */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat; /* prevents tiling */
+  min-height: 350px; /* gives the card enough height to show the image */
+}
+.card-cover {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 450px;
+  color: #fff; /* text white by default */
+  overflow: hidden;
+}
+
+.card-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.2),
+    rgba(0, 0, 0, 0.6)
+  ); /* top light → bottom darker */
+  z-index: 1;
+}
+
+.card-cover h3 {
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
